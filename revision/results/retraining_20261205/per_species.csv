@@ -1,0 +1,101 @@
+model,species,support,predicted,precision,recall,f1
+Hybrid ViT,Asparagus,21,3,1.0,0.14285714285714285,0.25
+Hybrid ViT,Eggplant,20,20,1.0,1.0,1.0
+Hybrid ViT,Beetroot,20,0,0.0,0.0,0.0
+Hybrid ViT,Coriander,21,22,0.9545454545454546,1.0,0.9767441860465116
+Hybrid ViT,Spinach,20,15,1.0,0.75,0.8571428571428571
+Hybrid ViT,Cucumber,25,25,1.0,1.0,1.0
+Hybrid ViT,Okra,19,19,1.0,1.0,1.0
+Hybrid ViT,Radish,20,24,0.7916666666666666,0.95,0.8636363636363636
+Hybrid ViT,Parsley,21,35,0.6,1.0,0.75
+Hybrid ViT,Thyme,21,45,0.4666666666666667,1.0,0.6363636363636364
+ResNet50,Asparagus,21,21,1.0,1.0,1.0
+ResNet50,Eggplant,20,20,1.0,1.0,1.0
+ResNet50,Beetroot,20,0,0.0,0.0,0.0
+ResNet50,Coriander,21,21,1.0,1.0,1.0
+ResNet50,Spinach,20,20,1.0,1.0,1.0
+ResNet50,Cucumber,25,25,1.0,1.0,1.0
+ResNet50,Okra,19,19,1.0,1.0,1.0
+ResNet50,Radish,20,28,0.7142857142857143,1.0,0.8333333333333334
+ResNet50,Parsley,21,33,0.6363636363636364,1.0,0.7777777777777778
+ResNet50,Thyme,21,21,1.0,1.0,1.0
+VGG19,Asparagus,21,13,1.0,0.6190476190476191,0.7647058823529411
+VGG19,Eggplant,20,28,0.7142857142857143,1.0,0.8333333333333334
+VGG19,Beetroot,20,11,1.0,0.55,0.7096774193548387
+VGG19,Coriander,21,29,0.7241379310344828,1.0,0.84
+VGG19,Spinach,20,21,0.9523809523809523,1.0,0.975609756097561
+VGG19,Cucumber,25,25,1.0,1.0,1.0
+VGG19,Okra,19,19,1.0,1.0,1.0
+VGG19,Radish,20,31,0.6451612903225806,1.0,0.7843137254901961
+VGG19,Parsley,21,11,0.9090909090909091,0.47619047619047616,0.625
+VGG19,Thyme,21,20,1.0,0.9523809523809523,0.975609756097561
+Hybrid ViT without augmentation,Asparagus,21,66,0.3181818181818182,1.0,0.4827586206896552
+Hybrid ViT without augmentation,Eggplant,20,0,0.0,0.0,0.0
+Hybrid ViT without augmentation,Beetroot,20,0,0.0,0.0,0.0
+Hybrid ViT without augmentation,Coriander,21,26,0.8076923076923077,1.0,0.8936170212765957
+Hybrid ViT without augmentation,Spinach,20,19,0.9473684210526315,0.9,0.9230769230769231
+Hybrid ViT without augmentation,Cucumber,25,7,0.5714285714285714,0.16,0.25
+Hybrid ViT without augmentation,Okra,19,40,0.475,1.0,0.6440677966101694
+Hybrid ViT without augmentation,Radish,20,44,0.45454545454545453,1.0,0.625
+Hybrid ViT without augmentation,Parsley,21,6,1.0,0.2857142857142857,0.4444444444444444
+Hybrid ViT without augmentation,Thyme,21,0,0.0,0.0,0.0
+ViT-B/16,Asparagus,21,21,1.0,1.0,1.0
+ViT-B/16,Eggplant,20,20,1.0,1.0,1.0
+ViT-B/16,Beetroot,20,9,1.0,0.45,0.6206896551724138
+ViT-B/16,Coriander,21,21,1.0,1.0,1.0
+ViT-B/16,Spinach,20,20,1.0,1.0,1.0
+ViT-B/16,Cucumber,25,25,1.0,1.0,1.0
+ViT-B/16,Okra,19,19,1.0,1.0,1.0
+ViT-B/16,Radish,20,30,0.6666666666666666,1.0,0.8
+ViT-B/16,Parsley,21,22,0.9545454545454546,1.0,0.9767441860465116
+ViT-B/16,Thyme,21,21,1.0,1.0,1.0
+VGG16,Asparagus,21,21,1.0,1.0,1.0
+VGG16,Eggplant,20,20,1.0,1.0,1.0
+VGG16,Beetroot,20,0,0.0,0.0,0.0
+VGG16,Coriander,21,21,1.0,1.0,1.0
+VGG16,Spinach,20,24,0.8333333333333334,1.0,0.9090909090909091
+VGG16,Cucumber,25,25,1.0,1.0,1.0
+VGG16,Okra,19,19,1.0,1.0,1.0
+VGG16,Radish,20,33,0.6060606060606061,1.0,0.7547169811320755
+VGG16,Parsley,21,37,0.5675675675675675,1.0,0.7241379310344828
+VGG16,Thyme,21,8,1.0,0.38095238095238093,0.5517241379310345
+ConvNeXt-Tiny,Asparagus,21,21,1.0,1.0,1.0
+ConvNeXt-Tiny,Eggplant,20,20,1.0,1.0,1.0
+ConvNeXt-Tiny,Beetroot,20,20,1.0,1.0,1.0
+ConvNeXt-Tiny,Coriander,21,21,1.0,1.0,1.0
+ConvNeXt-Tiny,Spinach,20,20,1.0,1.0,1.0
+ConvNeXt-Tiny,Cucumber,25,25,1.0,1.0,1.0
+ConvNeXt-Tiny,Okra,19,19,1.0,1.0,1.0
+ConvNeXt-Tiny,Radish,20,20,1.0,1.0,1.0
+ConvNeXt-Tiny,Parsley,21,21,1.0,1.0,1.0
+ConvNeXt-Tiny,Thyme,21,21,1.0,1.0,1.0
+Swin-T,Asparagus,21,21,1.0,1.0,1.0
+Swin-T,Eggplant,20,34,0.5882352941176471,1.0,0.7407407407407407
+Swin-T,Beetroot,20,0,0.0,0.0,0.0
+Swin-T,Coriander,21,21,1.0,1.0,1.0
+Swin-T,Spinach,20,20,1.0,1.0,1.0
+Swin-T,Cucumber,25,25,1.0,1.0,1.0
+Swin-T,Okra,19,19,1.0,1.0,1.0
+Swin-T,Radish,20,41,0.4878048780487805,1.0,0.6557377049180327
+Swin-T,Parsley,21,8,1.0,0.38095238095238093,0.5517241379310345
+Swin-T,Thyme,21,19,1.0,0.9047619047619048,0.95
+Hybrid CNN + projected mean pool,Asparagus,21,21,1.0,1.0,1.0
+Hybrid CNN + projected mean pool,Eggplant,20,24,0.8333333333333334,1.0,0.9090909090909091
+Hybrid CNN + projected mean pool,Beetroot,20,0,0.0,0.0,0.0
+Hybrid CNN + projected mean pool,Coriander,21,21,1.0,1.0,1.0
+Hybrid CNN + projected mean pool,Spinach,20,20,1.0,1.0,1.0
+Hybrid CNN + projected mean pool,Cucumber,25,36,0.6944444444444444,1.0,0.819672131147541
+Hybrid CNN + projected mean pool,Okra,19,19,1.0,1.0,1.0
+Hybrid CNN + projected mean pool,Radish,20,19,0.8947368421052632,0.85,0.8717948717948718
+Hybrid CNN + projected mean pool,Parsley,21,21,1.0,1.0,1.0
+Hybrid CNN + projected mean pool,Thyme,21,27,0.7777777777777778,1.0,0.875
+Hybrid with uniform token mixing,Asparagus,21,9,1.0,0.42857142857142855,0.6
+Hybrid with uniform token mixing,Eggplant,20,20,1.0,1.0,1.0
+Hybrid with uniform token mixing,Beetroot,20,0,0.0,0.0,0.0
+Hybrid with uniform token mixing,Coriander,21,21,1.0,1.0,1.0
+Hybrid with uniform token mixing,Spinach,20,18,1.0,0.9,0.9473684210526315
+Hybrid with uniform token mixing,Cucumber,25,25,1.0,1.0,1.0
+Hybrid with uniform token mixing,Okra,19,19,1.0,1.0,1.0
+Hybrid with uniform token mixing,Radish,20,49,0.40816326530612246,1.0,0.5797101449275363
+Hybrid with uniform token mixing,Parsley,21,12,1.0,0.5714285714285714,0.7272727272727273
+Hybrid with uniform token mixing,Thyme,21,35,0.6,1.0,0.75

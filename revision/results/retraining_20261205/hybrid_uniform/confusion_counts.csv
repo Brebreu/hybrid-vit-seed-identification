@@ -1,0 +1,11 @@
+true_species,Asparagus,Eggplant,Beetroot,Coriander,Spinach,Cucumber,Okra,Radish,Parsley,Thyme
+Asparagus,9,0,0,0,0,0,0,0,0,12
+Eggplant,0,20,0,0,0,0,0,0,0,0
+Beetroot,0,0,0,0,0,0,0,20,0,0
+Coriander,0,0,0,21,0,0,0,0,0,0
+Spinach,0,0,0,0,18,0,0,0,0,2
+Cucumber,0,0,0,0,0,25,0,0,0,0
+Okra,0,0,0,0,0,0,19,0,0,0
+Radish,0,0,0,0,0,0,0,20,0,0
+Parsley,0,0,0,0,0,0,0,9,12,0
+Thyme,0,0,0,0,0,0,0,0,0,21

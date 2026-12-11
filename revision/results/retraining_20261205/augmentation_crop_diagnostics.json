@@ -1,0 +1,8 @@
+{
+  "training_photos": 620,
+  "draws_per_photo": 1,
+  "proxy": "At least one RGB channel below 200, after flip or rotation and before cropping.",
+  "median_retained": 0.8865792410714286,
+  "crops_below_1pct_proxy_foreground": 0,
+  "interpretation": "Intensity proxy for a sampled crop; not a biological segmentation or gradient measurement."
+}

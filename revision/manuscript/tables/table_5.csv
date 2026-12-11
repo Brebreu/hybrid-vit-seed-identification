@@ -1,0 +1,11 @@
+Model,Clean,Brightness,Noise,Blur
+Hybrid ViT,73.34,67.53,71.11,53.66
+Hybrid ViT without augmentation,42.63,48.56,39.27,23.03
+CNN + projected mean pooling,84.76,71.38,81.40,56.27
+Hybrid with uniform token mixing,76.04,65.04,71.70,55.83
+ResNet50,86.11,81.95,84.57,57.45
+VGG16,79.40,80.56,76.80,37.50
+VGG19,85.08,88.74,77.00,58.69
+ViT-B/16,93.97,68.98,91.17,50.38
+ConvNeXt-Tiny,100.00,99.51,98.50,82.39
+Swin-T,78.98,78.63,80.46,54.18

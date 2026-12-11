@@ -1,0 +1,7 @@
+# Python 3.11.5. Install the CUDA builds of torch and torchvision as in README.md.
+torch==2.3.1+cu118
+torchvision==0.18.1+cu118
+numpy==1.26.4
+Pillow==10.3.0
+matplotlib==3.9.0
+scikit-learn==1.5.2

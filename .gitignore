@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.docx
+*.pdf
+*.jpg
+*.png
+!revision/manuscript/*.png
+Fotos_Lilian*/
+revision/pretrained/
+revision/results/new_run*/
+.env
+.venv/

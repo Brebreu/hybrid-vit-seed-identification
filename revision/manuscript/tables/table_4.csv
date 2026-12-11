@@ -1,0 +1,11 @@
+Model,Correct,Accuracy,Weighted F1,Macro F1
+Hybrid ViT,164,78.85,73.70,73.34
+Hybrid ViT without augmentation,109,52.40,42.16,42.63
+CNN + projected mean pooling,185,88.94,84.85,84.76
+Hybrid with uniform token mixing,165,79.33,76.52,76.04
+ResNet50,188,90.38,86.54,86.11
+VGG16,175,84.13,79.84,79.40
+VGG19,179,86.06,85.27,85.08
+ViT-B/16,197,94.71,94.19,93.97
+ConvNeXt-Tiny,208,100.00,100.00,100.00
+Swin-T,173,83.17,79.55,78.98

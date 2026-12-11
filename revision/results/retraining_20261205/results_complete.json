@@ -1,0 +1,8 @@
+{
+  "models": 10,
+  "photos_per_model": 208,
+  "heldout_scope": "retrospective between-date evaluation; previously used in historical runs; physical lot independence unknown",
+  "uncertainty_scope": "Stratified paired photographic resampling; descriptive only; no CI for new lots or sessions.",
+  "compute_scope": "GPU inference FP32; CPU profiler instrumented FLOPs; operation coverage in evaluation JSON.",
+  "reporting_code_sha256": "7e8a816d64c527321a12c95dceb6fcb24435cff097dffd2eb35563826d46a01b"
+}

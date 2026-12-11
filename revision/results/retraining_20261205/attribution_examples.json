@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Validation/Asparagus/redimensioned_IMG_20210602_113915.jpg",
+    "model": "hybrid_aug",
+    "method": "Grad-CAM"
+  },
+  {
+    "id": "Validation/Okra/redimensioned_IMG_20210602_113524.jpg",
+    "model": "hybrid_aug",
+    "method": "Grad-CAM"
+  },
+  {
+    "id": "Validation/Asparagus/redimensioned_IMG_20210602_113915.jpg",
+    "model": "resnet50",
+    "method": "Grad-CAM"
+  },
+  {
+    "id": "Validation/Okra/redimensioned_IMG_20210602_113524.jpg",
+    "model": "resnet50",
+    "method": "Grad-CAM"
+  },
+  {
+    "id": "Validation/Asparagus/redimensioned_IMG_20210602_113915.jpg",
+    "model": "vgg19",
+    "method": "Grad-CAM"
+  },
+  {
+    "id": "Validation/Okra/redimensioned_IMG_20210602_113524.jpg",
+    "model": "vgg19",
+    "method": "Grad-CAM"
+  },
+  {
+    "id": "Validation/Asparagus/redimensioned_IMG_20210602_113915.jpg",
+    "model": "vit_b16",
+    "method": "Gradient × input"
+  },
+  {
+    "id": "Validation/Okra/redimensioned_IMG_20210602_113524.jpg",
+    "model": "vit_b16",
+    "method": "Gradient × input"
+  }
+]

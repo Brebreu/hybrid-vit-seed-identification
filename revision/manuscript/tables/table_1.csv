@@ -1,0 +1,12 @@
+Species,Training,Internal validation,Final evaluation
+Asparagus,56,14,21
+Eggplant,64,16,20
+Beetroot,57,14,20
+Coriander,64,16,21
+Spinach,63,16,20
+Cucumber,60,15,25
+Okra,64,16,19
+Radish,64,16,20
+Parsley,64,16,21
+Thyme,64,16,21
+Total,620,155,208

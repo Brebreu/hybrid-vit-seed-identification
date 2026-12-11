@@ -1,0 +1,11 @@
+Model,Params (M),Size (MiB),Latency (ms),Images/s,GFLOPs
+Hybrid ViT,110.18,420.7,18.37,372.9,16.92
+Hybrid ViT without augmentation,110.18,420.7,18.99,379.9,16.92
+CNN + projected mean pooling,25.09,96.0,10.64,545.3,8.33
+Hybrid with uniform token mixing,81.84,312.5,16.99,419.0,13.99
+ResNet50,23.53,90.1,10.45,553.2,8.17
+VGG16,134.30,512.3,7.49,349.5,30.93
+VGG19,139.61,532.6,9.21,301.1,39.26
+ViT-B/16,85.81,327.4,9.68,247.1,35.13
+ConvNeXt-Tiny,27.83,106.2,9.82,561.0,8.91
+Swin-T,27.53,105.3,19.80,390.5,8.99

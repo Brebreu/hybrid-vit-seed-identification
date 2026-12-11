@@ -1,0 +1,8 @@
+Parameter,Value
+Loss function,Multiclass cross-entropy
+Optimizer and learning rate,"Adam, 0.0001"
+Effective batch size,32 (microbatches of 8)
+Maximum epochs,30
+Early stopping patience,5 epochs
+Checkpoint selection,Highest internal macro F1-score
+Seed,42
